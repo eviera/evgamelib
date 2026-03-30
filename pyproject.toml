@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evgamelib"
+version = "0.1.0"
+description = "Motor de juegos 2D basado en Pygame para juegos de accion y plataformas"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "pygame>=2.0",
+]
+
+[project.optional-dependencies]
+audio = ["numpy"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["evgamelib*"]
